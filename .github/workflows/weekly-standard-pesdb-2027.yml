@@ -120,7 +120,7 @@ jobs:
           path: output/discovery
           merge-multiple: true
       - name: Validate and build player chunks
-        run: python pipeline_github_2027.py assemble-discovery --chunk-size 75
+        run: python pipeline_github_2027.py assemble-discovery --chunk-size 100
       - name: Publish discovery summary
         run: cat output/standard_2027_prepare_summary.json >> "$GITHUB_STEP_SUMMARY"
       - name: Export chunk matrix

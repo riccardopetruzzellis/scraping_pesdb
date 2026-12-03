@@ -32,7 +32,7 @@ jobs:
       - name: Split the existing export into repair chunks
         shell: bash
         run: |
-          args=(prepare-position-repair --chunk-size 75)
+          args=(prepare-position-repair --chunk-size 100)
           if [ -n "${{ inputs.player_limit }}" ]; then
             args+=(--player-limit "${{ inputs.player_limit }}")
           fi
